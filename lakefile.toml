@@ -1,0 +1,17 @@
+name = "parser-bench"
+version = "0.1.0"
+defaultTargets = ["Bench", "ParserBench", "derparse"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Bench"
+globs = ["Bench.Spec.+", "Bench.Reference.+"]
+
+[[lean_lib]]
+name = "ParserBench"
+
+[[lean_exe]]
+name = "derparse"
+root = "Main"

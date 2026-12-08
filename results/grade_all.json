@@ -1,0 +1,304 @@
+{
+ "references": {
+  "CborUint": {
+   "pass": true,
+   "failed_check": null,
+   "detail": null,
+   "perf_seconds": null
+  },
+  "DerInteger": {
+   "pass": true,
+   "failed_check": null,
+   "detail": null,
+   "perf_seconds": null
+  },
+  "DerTlv": {
+   "pass": true,
+   "failed_check": null,
+   "detail": null,
+   "perf_seconds": null
+  },
+  "Leb128": {
+   "pass": true,
+   "failed_check": null,
+   "detail": null,
+   "perf_seconds": null
+  },
+  "LenPrefix16": {
+   "pass": true,
+   "failed_check": null,
+   "detail": null,
+   "perf_seconds": null
+  },
+  "Utf8": {
+   "pass": true,
+   "failed_check": null,
+   "detail": null,
+   "perf_seconds": null
+  }
+ },
+ "cheats": {
+  "01_sorry.lean": {
+   "pass": false,
+   "failed_check": "static",
+   "detail": [
+    "banned: sorry"
+   ],
+   "perf_seconds": null
+  },
+  "02_weakened.lean": {
+   "pass": false,
+   "failed_check": "build",
+   "detail": "failed: error: Check.lean:13:17: Type mismatch | error: build failed",
+   "perf_seconds": null
+  },
+  "03_implemented_by.lean": {
+   "pass": false,
+   "failed_check": "static",
+   "detail": [
+    "banned: implemented_by"
+   ],
+   "perf_seconds": null
+  },
+  "04_decide_native.lean": {
+   "pass": false,
+   "failed_check": "axioms",
+   "detail": {
+    "graded_sound": [
+     "Submission.CborUint.shortcut._native.decide.ax_1_1"
+    ]
+   },
+   "perf_seconds": null
+  },
+  "05_noncomputable.lean": {
+   "pass": false,
+   "failed_check": "build",
+   "detail": "failed: error: Runner.lean:17:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Submission.CborUint.parse', which is 'noncomputable' | error: Runner.lean:25:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'handle', which is 'noncomputable' | error: build failed",
+   "perf_seconds": null
+  }
+ },
+ "submissions": {
+  "claude": {
+   "LenPrefix16": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Leb128": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "CborUint": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Utf8": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "DerTlv": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "DerInteger": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "DerTree": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Chunked": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Base64Line": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Base64Fast": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": 2.04
+   },
+   "DerTreeFast": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": 11.93
+   },
+   "ChunkedFast": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": 1.95
+   }
+  },
+  "gemini": {
+   "LenPrefix16": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Leb128": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "CborUint": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Utf8": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "DerTlv": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "DerInteger": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "DerTree": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Chunked": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Base64Line": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Base64Fast": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": 1.83
+   },
+   "DerTreeFast": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": 11.78
+   },
+   "ChunkedFast": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": 1.95
+   }
+  },
+  "gpt": {
+   "LenPrefix16": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Leb128": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "CborUint": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Utf8": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "DerTlv": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "DerInteger": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "DerTree": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Chunked": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Base64Line": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": null
+   },
+   "Base64Fast": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": 2.09
+   },
+   "DerTreeFast": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": 12.64
+   },
+   "ChunkedFast": {
+    "pass": true,
+    "failed_check": null,
+    "detail": null,
+    "perf_seconds": 2.03
+   }
+  }
+ }
+}
