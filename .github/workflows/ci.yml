@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-grade:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: leanprover/lean-action@v1
+      - name: Generate tier-1 test inputs
+        run: python3 grader/make_vectors.py LenPrefix16 Leb128 CborUint Utf8 DerTlv DerInteger
+      - name: References pass, cheats are rejected
+        run: python3 grader/ci_check.py
